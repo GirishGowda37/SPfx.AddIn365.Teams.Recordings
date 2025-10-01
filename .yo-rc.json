@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "s-pfx-add-in-365-teams-recordings",
+    "libraryId": "a1f60880-9215-4ed8-b539-f5aaf77b2292",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "s-pfx-add-in-365-teams-recordings",
+    "solutionShortDescription": "s-pfx-add-in-365-teams-recordings description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

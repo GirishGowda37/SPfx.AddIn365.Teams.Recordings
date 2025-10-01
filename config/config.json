@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "recording-list-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/recordingList/RecordingListWebPart.js",
+          "manifest": "./src/webparts/recordingList/RecordingListWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "RecordingListWebPartStrings": "lib/webparts/recordingList/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Personal Teams Recordings",
+    "id": "37c43899-0e41-4b1f-a9e8-f59e1df3ad82",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Files.Read.All"
+      }
+    ],
+    "metadata": {
+      "shortDescription": {
+        "default": "personal-teams-recordings description"
+      },
+      "longDescription": {
+        "default": "personal-teams-recordings description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "personal-recordings Feature",
+        "description": "The feature that activates elements of the personal-teams-recordings solution.",
+        "id": "37792886-4821-4eef-972d-c1e957fdb28b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/personal-teams-recordings.sppkg"
+  }
+}
