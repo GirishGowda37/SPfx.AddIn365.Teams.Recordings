@@ -27,6 +27,7 @@ export const useRecordings = (context: WebPartContext): IRecordingState => {
 
         const recordings: IRecording[] = response.value.map((item: any) => ({
           id: item.id,
+          name: item.name,
           createdDateTime: item.createdDateTime,
           recordingContentUrl: item["@microsoft.graph.downloadUrl"],
           meetingOrganizer: {

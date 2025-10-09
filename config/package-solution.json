@@ -3,7 +3,7 @@
   "solution": {
     "name": "Personal Teams Recordings",
     "id": "37c43899-0e41-4b1f-a9e8-f59e1df3ad82",
-    "version": "1.0.0.0",
+    "version": "1.0.1.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,

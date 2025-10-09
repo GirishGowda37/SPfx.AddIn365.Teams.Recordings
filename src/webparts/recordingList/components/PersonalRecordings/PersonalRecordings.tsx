@@ -14,10 +14,19 @@ interface IPersonalRecordingsProps {
 export const PersonalRecordings: React.FC<IPersonalRecordingsProps> = ({ recordings, loading, error }) => {
   const columns: IColumn[] = [
     {
+      key: "name",
+      name: "Name",
+      fieldName: "name",
+      minWidth: 700,
+      maxWidth: 700,
+      isResizable: true,
+      onRender: (item: IRecording) => <Text>{item.name || "Unknown"}</Text>,
+    },
+    {
       key: "organizer",
       name: strings.CreatedByText,
       fieldName: "meetingOrganizer",
-      minWidth: 150,
+      minWidth: 70,
       isResizable: true,
       onRender: (item: IRecording) => <Text>{item.meetingOrganizer?.displayName || "Unknown"}</Text>,
     },
@@ -25,7 +34,7 @@ export const PersonalRecordings: React.FC<IPersonalRecordingsProps> = ({ recordi
       key: "created",
       name: "Created Date",
       fieldName: "createdDateTime",
-      minWidth: 150,
+      minWidth: 70,
       isResizable: true,
       onRender: (item: IRecording) => <Text>{new Date(item.createdDateTime).toLocaleString()}</Text>,
     },
