@@ -4,6 +4,12 @@
 
 Short summary on functionality and used technologies.
 
+## Interview prep full-stack sample
+
+This repo also includes a practical end-to-end sample for .NET + React
+interview prep in `e2e-dotnet-react/`. It contains a .NET 8 minimal API,
+a React + TypeScript client, and step-by-step run instructions.
+
 [picture of the solution in action, if possible]
 
 ## Used SharePoint Framework Version
