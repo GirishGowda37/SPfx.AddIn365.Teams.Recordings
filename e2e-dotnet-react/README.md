@@ -12,6 +12,7 @@ patterns (CRUD, filtering, pagination, validation, error handling).
 
 - `server/` - .NET 8 minimal API
 - `client/` - React + TypeScript + Vite
+- `FullStackInterview.sln` - solution file for the API project
 
 ## Running locally
 
